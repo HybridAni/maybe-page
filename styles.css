@@ -9,6 +9,7 @@ body{
     background-color: rgba(30, 52, 130, 0.759);
     padding-left: 24px;
     border-color: rgba(30,52,130,0.759);
+    border-bottom: 6px solid rgba(42, 3, 22, 0.821);
 }
 .links{
     display: flex;
@@ -36,7 +37,7 @@ a{
 .body1{
     display: flex;
     justify-content: space-around;
-    background-color: rgba(30, 52, 130, 0.759);
+    background-color: rgba(135, 22, 161, 0.823);
     align-items: center;
     padding:24px;
     padding-top: 120px;
