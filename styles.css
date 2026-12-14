@@ -1,0 +1,81 @@
+body{
+    margin: 0px;
+}
+.header{
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(30, 52, 130, 0.759);
+    padding-left: 24px;
+    border-color: rgba(30,52,130,0.759);
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    margin: 18px;
+    margin-right: 100px;
+    font-size: 20px;
+}
+a{
+    text-decoration: none;
+    color: rgba(252, 252, 252, 0.823);
+    padding: 12px;
+}
+.tit{
+    font-size: 50px;
+    background-color: rgb(15, 56, 143);
+    font-weight: 800;
+    color: aliceblue;
+    border: blue;
+    padding-left: 24px;
+    padding-right: 24px;
+    border-radius: 12px;
+}
+.body1{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(30, 52, 130, 0.759);
+    align-items: center;
+    padding:24px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+.bada{
+    font-family: cursive;
+    font-size: 48px;
+    font-style: oblique;
+    width: 400px;
+    font-weight: 550;
+}
+img{
+    height: 320px;
+    padding-right: 300px;
+}
+.left1{
+    padding-left: 240px;
+}
+.chota{
+    width: 600px;
+    font-size: 20px;
+    font-weight: 400;
+}
+.butt1{
+    color: aliceblue;
+    background-color: steelblue;
+    font-family: fantasy;
+    font-size: 26px;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 32px;
+    cursor: pointer;
+}
+.butt1:hover {
+    background-color: royalblue;
+}
+
+.butt1:active {
+    transform: scale(0.95);
+    background-color: darkblue;
+}
