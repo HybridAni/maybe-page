@@ -111,3 +111,25 @@ img{
     margin: 36px 42px;
     text-align: center;
 }
+.body3{
+    height: 480px;
+    background-color: rgba(69, 57, 38, 0.317);
+    text-align: center;
+    align-content: center;
+}
+.quote{
+    color: rgba(25, 21, 12, 0.552);
+    font-family: cursive;
+    font-size: 36px;
+    font-style: italic;
+    width: 800px;
+    margin: 48px auto;
+    text-align: left;
+}
+.auth{
+    color: rgba(22, 19, 12, 0.828);
+    text-align: right;
+    margin: 24px auto;
+    width: 720px;
+    padding-right:72px ;
+}
